@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local AI tools
+.agents/
+.claude/
+.cursor/
+.devin/
+
+# Generated Prisma client
+/app/generated/
+
+# Allow safe environment template
+!.env.example
